@@ -10,9 +10,48 @@ To get the wands without cheats, the player can use the gacha system provided wi
 
 Every wand in the game is listed below.
 
-Legendary:
-[Absolute Zero](github.com/lemoncodes237/diamond-spells/wiki/Absolute-Zero)
-[Absolute Zero](github.com/lemoncodes237/diamond-spells/wiki/Absolute-Zero)
+### Legendary:
+
 [Absolute Zero](github.com/lemoncodes237/diamond-spells/wiki/Absolute-Zero)
 
-Rare:
+[Calamity](github.com/lemoncodes237/diamond-spells/wiki/Calamity)
+
+[Clearsight](github.com/lemoncodes237/diamond-spells/wiki/Clearsight)
+
+[Crash Landing](github.com/lemoncodes237/diamond-spells/wiki/Crash-Landing)
+
+[Galaxy](github.com/lemoncodes237/diamond-spells/wiki/Galaxy)
+
+[Malison](github.com/lemoncodes237/diamond-spells/wiki/Malison)
+
+[Sahd](github.com/lemoncodes237/diamond-spells/wiki/Sahd)
+
+[Singularity](github.com/lemoncodes237/diamond-spells/wiki/Singularity)
+
+
+
+### Rare:
+
+[Blunder](github.com/lemoncodes237/diamond-spells/wiki/Blunder)
+
+[Companion](github.com/lemoncodes237/diamond-spells/wiki/Companion)
+
+[Conductor's Baton](github.com/lemoncodes237/diamond-spells/wiki/Conductors-Baton)
+
+[Ember Core](github.com/lemoncodes237/diamond-spells/wiki/Ember-Core)
+
+[Farmer's Delight](github.com/lemoncodes237/diamond-spells/wiki/Farmers-Delight)
+
+[Hydrogen](github.com/lemoncodes237/diamond-spells/wiki/Hydrogen)
+
+[Jumper](github.com/lemoncodes237/diamond-spells/wiki/Jumper)
+
+[Mining Fever](github.com/lemoncodes237/diamond-spells/wiki/Mining-Fever)
+
+[Nullification](github.com/lemoncodes237/diamond-spells/wiki/Nullification)
+
+[Oceanic Judge](github.com/lemoncodes237/diamond-spells/wiki/Oceanic-Judge)
+
+[Size Shifter](github.com/lemoncodes237/diamond-spells/wiki/Size-Shifter)
+
+[Soren](github.com/lemoncodes237/diamond-spells/wiki/Soren)
