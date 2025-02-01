@@ -20,7 +20,7 @@ Every wand in the game is listed below.
 
 ### Legendary:
 
-[Absolute Zero](github.com/lemoncodes237/diamond-spells/wiki/Absolute-Zero) (Main DPS)
+[Absolute Zero](https://github.com/lemoncodes237/diamond-spells/wiki/Absolute-Zero) (Main DPS)
 
 [Calamity](github.com/lemoncodes237/diamond-spells/wiki/Calamity) (Main DPS)
 
