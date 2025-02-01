@@ -1,0 +1,1 @@
+## [Home](https://github.com/lemoncodes237/diamond-spells/wiki)
